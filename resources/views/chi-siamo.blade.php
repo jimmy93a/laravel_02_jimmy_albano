@@ -26,6 +26,7 @@
         <li class="nav-item">
           <a class="nav-link" href="/servizi">Servizi</a>
         </li>
+        </ul>
     </div>
   </div>
 </nav>
